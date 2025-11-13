@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    padding: 20px;
+}
+
+.profile-card {
+    background: white;
+    border-radius: 20px;
+    padding: 40px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+.profile-image {
+    margin-bottom: 30px;
+}
+
+.profile-image img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #f0f0f0;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.name {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.title {
+    color: #666;
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.social-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.social-link i {
+    font-size: 1.2rem;
+    width: 20px;
+}
+
+.social-link span {
+    font-weight: 500;
+}
+
+/* Cores específicas para cada rede social */
+.social-link:nth-child(1):hover {
+    background: #333;
+    color: white;
+    border-color: #333;
+}
+
+.social-link:nth-child(2):hover {
+    background: #0077b5;
+    color: white;
+    border-color: #0077b5;
+}
+
+.social-link:nth-child(3):hover {
+    background: #e4405f;
+    color: white;
+    border-color: #e4405f;
+}
+
+.social-link:nth-child(4):hover {
+    background: #ea4335;
+    color: white;
+    border-color: #ea4335;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .profile-card {
+        padding: 30px 20px;
+        margin: 20px;
+    }
+    
+    .name {
+        font-size: 1.5rem;
+    }
+    
+    .profile-image img {
+        width: 120px;
+        height: 120px;
+    }
+}
